@@ -1,0 +1,78 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #F5F1EC;
+  color: #3E2F2B;
+}
+
+/* HERO */
+.lumo-hero {
+  height: 90vh;
+  background: url('https://images.unsplash.com/photo-1603006905003-be475563bc59') center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+.lumo-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.3);
+}
+.lumo-hero-content {
+  position: relative;
+  color: white;
+  text-align: center;
+}
+.lumo-btn {
+  background: #D6C3B3;
+  padding: 12px 25px;
+  text-decoration: none;
+}
+
+/* PRODUCTS */
+.lumo-products {
+  padding: 60px 20px;
+  text-align: center;
+}
+.lumo-grid {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 20px;
+}
+
+/* ABOUT */
+.lumo-about-container {
+  display: flex;
+  gap: 30px;
+  padding: 60px 20px;
+}
+
+/* VALUES */
+.lumo-values {
+  display: flex;
+  justify-content: space-around;
+  padding: 50px;
+}
+
+/* NEWSLETTER */
+.lumo-newsletter {
+  text-align: center;
+  padding: 60px;
+}
+
+/* FOOTER */
+.lumo-footer {
+  background: #3E2F2B;
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+  .lumo-grid { grid-template-columns: repeat(2,1fr); }
+  .lumo-about-container { flex-direction: column; }
+  .lumo-values { flex-direction: column; text-align: center; }
+}

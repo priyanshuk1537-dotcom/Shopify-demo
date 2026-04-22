@@ -1,0 +1,19 @@
+<section class="lumo-products">
+  <h2>Featured Candles</h2>
+  <div class="lumo-grid">
+    {% for i in (1..4) %}
+    <div>
+      <img src="https://via.placeholder.com/300">
+      <h3>Candle {{ i }}</h3>
+      <p>₹499</p>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Products",
+  "settings": []
+}
+{% endschema %}

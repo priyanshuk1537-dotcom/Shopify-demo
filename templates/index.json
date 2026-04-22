@@ -1,0 +1,11 @@
+{
+  "sections": {
+    "hero": { "type": "lumo-hero" },
+    "products": { "type": "lumo-products" },
+    "about": { "type": "lumo-about" },
+    "values": { "type": "lumo-values" },
+    "newsletter": { "type": "lumo-newsletter" },
+    "footer": { "type": "lumo-footer" }
+  },
+  "order": ["hero", "products", "about", "values", "newsletter", "footer"]
+}

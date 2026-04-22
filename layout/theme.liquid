@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>{{ shop.name }}</title>
+  {{ content_for_header }}
+  {{ 'lumo.css' | asset_url | stylesheet_tag }}
+</head>
+<body>
+
+  {{ content_for_layout }}
+
+</body>
+</html>
